@@ -1,0 +1,116 @@
+ h1{
+    color: #37747c;
+}
+
+.second{
+    color: #5c969e; 
+}
+
+.navigation {
+    max-width: 100%;
+    
+}
+
+.first{
+ max-width: 100%;
+ background-color: #c7eae1;
+ height: 600px;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+}
+
+.third{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.profilepic{
+  background: linear-gradient(300deg, #6bae9d, #a0d2c6, #ccecb6);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+  border-radius: 500px;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+  
+}
+
+/* Base state of the image */
+.hover-bounce {
+  opacity: 1; /* Fully visible by default */
+  transition: opacity 0.5s ease-in-out; /* Smooth fade effect */
+  
+}
+
+/* State when hovered */
+.hover-bounce:hover {
+   opacity: 0.3;
+   
+}
+
+
+.progress-box {
+  width: 100%;
+  max-width: 400px;
+  font-family: sans-serif;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.progress-bar-background {
+  width: 100%;
+  height: 16px;
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden; /* Keeps the filled corners rounded */
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #6bae9d; /* Green fill color */
+  border-radius: 8px 0 0 8px;
+  
+
+}
+
+.infos{
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+}
+
+.contact{
+    background-color: #528e85 ;
+    
+}
+
+.contacttext{
+    color: #c7eae1;
+}
+
+.contactText {
+  font-size: 2rem;
+}
+
+.white{
+    filter: brightness(0) invert(1);
+}
+/* #c7eae1 #ade2d5 #ade2d5 */
+
