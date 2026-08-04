@@ -1,2 +1,2 @@
 # Personal-Site
-Capstone 2 project - A personal website about myself
+Capstone 2 project 
